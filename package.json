@@ -1,0 +1,25 @@
+{
+  "name": "mini-chrome-mcp",
+  "version": "0.1.0",
+  "description": "MCP server tối giản điều khiển Chrome (open_url, get_text, screenshot) qua Chrome DevTools Protocol",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "chrome",
+    "puppeteer",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "puppeteer-core": "^26.0.0",
+    "zod": "^4.6.7"
+  }
+}
